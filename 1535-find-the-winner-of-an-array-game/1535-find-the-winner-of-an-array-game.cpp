@@ -19,6 +19,6 @@ public:
                 return max_el;
             }
         }
-        return winner;
+        return 0;
     }
 };
