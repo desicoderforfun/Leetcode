@@ -12,7 +12,7 @@ public:
                 
             }
             else{
-                nums[m++]==1;
+                m++;
             }
         }
         for(int i=0;i< nums.size(); i++){
