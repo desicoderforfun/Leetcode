@@ -7,21 +7,14 @@ public:
         for (int &n: nums){
             t_xor = t_xor^n;
 
-            if(n>0){
-                c++;
-            }
+            if(n>0) c++;
+            
         }
 
-        if(t_xor !=0){
-            return n;
-        }
+        if(t_xor !=0) return n;
         else{
-            if(c>0){
-                return n-1;
+            if(c>0) return n-1;
             }
-            else{
-                return 0;
-            }
-        }
+        return 0;
     }
 };
