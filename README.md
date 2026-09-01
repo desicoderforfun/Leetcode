@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0852-peak-index-in-a-mountain-array](https://github.com/desicoderforfun/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/desicoderforfun/Leetcode/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1552-magnetic-force-between-two-balls](https://github.com/desicoderforfun/Leetcode/tree/master/1552-magnetic-force-between-two-balls) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/desicoderforfun/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/desicoderforfun/Leetcode/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
 ## Hash Table
 |  |
@@ -34,10 +35,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/desicoderforfun/Leetcode/tree/master/0075-sort-colors) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/desicoderforfun/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/desicoderforfun/Leetcode/tree/master/1552-magnetic-force-between-two-balls) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/desicoderforfun/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Two Pointers
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/desicoderforfun/Leetcode/tree/master/0075-sort-colors) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/desicoderforfun/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Quicksort
 |  |
 | ------- |
@@ -62,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0410-split-array-largest-sum](https://github.com/desicoderforfun/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/desicoderforfun/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
 | [1552-magnetic-force-between-two-balls](https://github.com/desicoderforfun/Leetcode/tree/master/1552-magnetic-force-between-two-balls) |
+| [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/desicoderforfun/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Ternary Search
 |  |
 | ------- |
