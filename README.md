@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/desicoderforfun/Leetcode/tree/master/0069-sqrtx) |
+| [1512-number-of-good-pairs](https://github.com/desicoderforfun/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [2769-find-the-maximum-achievable-number](https://github.com/desicoderforfun/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/desicoderforfun/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/desicoderforfun/Leetcode/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0442-find-all-duplicates-in-an-array](https://github.com/desicoderforfun/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0724-find-pivot-index](https://github.com/desicoderforfun/Leetcode/tree/master/0724-find-pivot-index) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/desicoderforfun/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1512-number-of-good-pairs](https://github.com/desicoderforfun/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [1535-find-the-winner-of-an-array-game](https://github.com/desicoderforfun/Leetcode/tree/master/1535-find-the-winner-of-an-array-game) |
 | [1552-magnetic-force-between-two-balls](https://github.com/desicoderforfun/Leetcode/tree/master/1552-magnetic-force-between-two-balls) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/desicoderforfun/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0442-find-all-duplicates-in-an-array](https://github.com/desicoderforfun/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1512-number-of-good-pairs](https://github.com/desicoderforfun/Leetcode/tree/master/1512-number-of-good-pairs) |
 | [3668-restore-finishing-order](https://github.com/desicoderforfun/Leetcode/tree/master/3668-restore-finishing-order) |
 ## Sorting
 |  |
@@ -96,4 +99,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0410-split-array-largest-sum](https://github.com/desicoderforfun/Leetcode/tree/master/0410-split-array-largest-sum) |
+## Counting
+|  |
+| ------- |
+| [1512-number-of-good-pairs](https://github.com/desicoderforfun/Leetcode/tree/master/1512-number-of-good-pairs) |
 <!---LeetCode Topics End-->
