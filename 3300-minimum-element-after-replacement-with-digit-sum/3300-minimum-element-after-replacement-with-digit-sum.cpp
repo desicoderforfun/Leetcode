@@ -1,18 +1,16 @@
 class Solution {
 public:
     int minElement(vector<int>& nums) {
-        int min=INT_MAX;
-        for(int i=0;i<nums.size();i++){
+        int ans=INT_MAX;
+        for(int i:nums){
             int sum=0;
-            while(nums[i]>0){
-                int r=nums[i]%10;
-                sum = sum + r;
-                nums[i]=nums[i]/10;
+            while(i>0){
+                int r=i%10;
+                sum +=r;
+                i/=10;
             }
-            if(sum<min){
-                min=sum;
-            }
+            ans=min(ans,sum);
         }
-        return min;
+        return ans;
     }
 };
