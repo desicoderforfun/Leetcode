@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0069-sqrtx](https://github.com/desicoderforfun/Leetcode/tree/master/0069-sqrtx) |
 | [1512-number-of-good-pairs](https://github.com/desicoderforfun/Leetcode/tree/master/1512-number-of-good-pairs) |
+| [2235-add-two-integers](https://github.com/desicoderforfun/Leetcode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/desicoderforfun/Leetcode/tree/master/2413-smallest-even-multiple) |
 | [2769-find-the-maximum-achievable-number](https://github.com/desicoderforfun/Leetcode/tree/master/2769-find-the-maximum-achievable-number) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/desicoderforfun/Leetcode/tree/master/2894-divisible-and-non-divisible-sums-difference) |
