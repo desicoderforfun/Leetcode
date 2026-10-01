@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/desicoderforfun/Leetcode/tree/master/0069-sqrtx) |
+| [0189-rotate-array](https://github.com/desicoderforfun/Leetcode/tree/master/0189-rotate-array) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/desicoderforfun/Leetcode/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/desicoderforfun/Leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1486-xor-operation-in-an-array](https://github.com/desicoderforfun/Leetcode/tree/master/1486-xor-operation-in-an-array) |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/desicoderforfun/Leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0075-sort-colors](https://github.com/desicoderforfun/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/desicoderforfun/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/desicoderforfun/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/desicoderforfun/Leetcode/tree/master/0283-move-zeroes) |
 | [0410-split-array-largest-sum](https://github.com/desicoderforfun/Leetcode/tree/master/0410-split-array-largest-sum) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/desicoderforfun/Leetcode/tree/master/0442-find-all-duplicates-in-an-array) |
@@ -69,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0075-sort-colors](https://github.com/desicoderforfun/Leetcode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/desicoderforfun/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0189-rotate-array](https://github.com/desicoderforfun/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/desicoderforfun/Leetcode/tree/master/0283-move-zeroes) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/desicoderforfun/Leetcode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 ## Quicksort
