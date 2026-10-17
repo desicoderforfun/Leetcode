@@ -1,22 +1,21 @@
 class Solution {
 public:
     void sortColors(vector<int>& nums) {
-        int l=0,m=0,h=nums.size()-1;
-        while(m<=h){
-            if(nums[m]==0){
-                swap(nums[l++],nums[m++]);
-                
+        int low=0,mid=0;
+        int high=nums.size()-1;
+        while(low<=mid && mid<=high){
+            if(nums[mid]==0){
+                swap(nums[low],nums[mid]);
+                low++;
+                mid++;
             }
-            else if(nums[m]==2){
-                swap(nums[h--],nums[m]);
-                
+            else if(nums[mid]==1){
+                mid++;
             }
             else{
-                m++;
+                swap(nums[mid],nums[high]);
+                high--;
             }
-        }
-        for(int i=0;i< nums.size(); i++){
-            cout<<nums[i];
         }
     }
 };
